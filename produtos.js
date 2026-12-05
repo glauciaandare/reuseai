@@ -15,7 +15,7 @@ const produtos = [
   },
   {
     titulo: 'Monitor Curvo Samsung 27 Fhd Hdmi Vga Freesync Cf390',
-    imagem: 'assets/monitor-samsung.jpg',
+    imagem: 'assets/monitor-samsung.png',
     link: 'https://www.mercadolivre.com.br/monitor-curvo-samsung-27--fhd-hdmi-vga-freesync-cf390/up/MLBU5781950942'
   },
   
