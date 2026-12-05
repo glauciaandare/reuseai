@@ -37,3 +37,11 @@ footer p { margin: 0 0 5px; }
   .product { flex-direction: column; align-items: stretch; }
   .product img { align-self: center; }
 }
+
+.developer {
+    margin-top: 16px;
+    padding-top: 12px;
+    border-top: 1px solid #d3e2d8;
+    font-size: 1rem;
+    color: #135e42;
+}
