@@ -1,3 +1,4 @@
+import { gerenciarProdutos } from "./admin.js";
 async function autenticar(request, env) {
   const authorization = request.headers.get("Authorization");
 
@@ -58,12 +59,7 @@ export default {
         );
       }
 
-      return Response.json(
-        {
-          erro: "Rota nao encontrada",
-        },
-        { status: 404 },
-      );
+      return gerenciarProdutos(request, env);
     }
 
     // Verificação do backend
