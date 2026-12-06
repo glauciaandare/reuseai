@@ -1,0 +1,226 @@
+/* Configurações gerais */
+:root {
+    --verde: #17684b;
+    --verde-escuro: #104b36;
+    --fundo: #f2f8f4;
+    --branco: #ffffff;
+    --texto: #24352d;
+    --borda: #81988a;
+    --vermelho: #b42318;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+[hidden] {
+    display: none !important;
+}
+
+body {
+    margin: 0;
+    background: var(--fundo);
+    color: var(--texto);
+    font-family: Arial, sans-serif;
+    font-size: 18px;
+    line-height: 1.6;
+}
+
+/* Área principal */
+.container {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 24px;
+}
+
+/* Cabeçalho */
+header {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.logo {
+    width: 220px;
+    max-width: 100%;
+    height: auto;
+}
+
+h1 {
+    font-size: 1.8rem;
+    color: var(--verde-escuro);
+}
+
+h2 {
+    font-size: 1.4rem;
+    color: var(--verde-escuro);
+}
+
+/* Login e formulário */
+#login,
+#editor {
+    background: var(--branco);
+    border: 1px solid var(--borda);
+    border-radius: 12px;
+    padding: 24px;
+    margin-bottom: 24px;
+}
+
+#login {
+    max-width: 500px;
+    margin: 0 auto;
+}
+
+label {
+    display: block;
+    font-weight: bold;
+    margin-top: 16px;
+    margin-bottom: 6px;
+}
+
+input,
+select {
+    width: 100%;
+    padding: 12px;
+    min-height: 48px;
+    font: inherit;
+    color: var(--texto);
+    background: var(--branco);
+    border: 1px solid var(--borda);
+    border-radius: 6px;
+}
+
+/* Botões */
+button {
+    background: var(--verde);
+    color: var(--branco);
+    border: 2px solid transparent;
+    border-radius: 8px;
+    padding: 12px 20px;
+    min-height: 48px;
+    font: inherit;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+button:hover {
+    background: var(--verde-escuro);
+}
+
+button:disabled {
+    opacity: 0.65;
+    cursor: not-allowed;
+}
+
+#form-login button {
+    width: 100%;
+    margin-top: 24px;
+}
+
+#cancelar,
+#sair,
+.secundario {
+    background: var(--branco);
+    color: var(--verde-escuro);
+    border: 2px solid var(--verde);
+}
+
+.excluir {
+    background: var(--vermelho);
+}
+
+.excluir:hover {
+    background: #8c1c13;
+}
+
+/* Acessibilidade */
+:focus-visible {
+    outline: 3px solid #005fcc;
+    outline-offset: 4px;
+}
+
+/* Grupo de ações */
+.acoes {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin: 20px 0;
+}
+
+/* Prévia da fotografia */
+#preview {
+    display: block;
+    width: 200px;
+    max-width: 100%;
+    height: auto;
+    margin-top: 16px;
+    border-radius: 8px;
+}
+
+/* Lista de produtos */
+.produto-card {
+    background: var(--branco);
+    border: 1px solid var(--borda);
+    border-radius: 12px;
+    padding: 20px;
+    margin-bottom: 16px;
+}
+
+.produto-card img {
+    width: 120px;
+    max-width: 100%;
+    height: auto;
+    object-fit: contain;
+}
+
+.produto-card h3 {
+    margin: 10px 0;
+    overflow-wrap: anywhere;
+}
+
+/* Mensagens do sistema */
+#mensagem {
+    text-align: center;
+    font-weight: bold;
+    overflow-wrap: anywhere;
+}
+
+.sucesso {
+    color: var(--verde-escuro);
+}
+
+.erro {
+    color: var(--vermelho);
+}
+
+/* Rodapé */
+footer {
+    text-align: center;
+    margin-top: 40px;
+    font-size: 1rem;
+}
+
+footer a {
+    color: var(--verde-escuro);
+    font-weight: bold;
+}
+
+/* Responsividade */
+@media (max-width: 600px) {
+    .container {
+        padding: 16px;
+    }
+
+    #login,
+    #editor,
+    .produto-card {
+        padding: 16px;
+    }
+
+    .acoes {
+        flex-direction: column;
+    }
+
+    button {
+        width: 100%;
+    }
+}

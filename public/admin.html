@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1">
+
+    <meta name="robots" content="noindex">
+
+    <title>ReUseAI - Painel Administrativo</title>
+
+    <link rel="icon" href="assets/favicon.png">
+    <link rel="stylesheet" href="admin.css">
+
+    <script src="admin.js" defer></script>
+</head>
+
+<body>
+
+    <main class="container">
+
+        <header>
+            <img class="logo"
+                 src="assets/logo.webp"
+                 alt="ReUseAI">
+
+            <h1>Painel administrativo</h1>
+        </header>
+
+        <!-- Autenticação -->
+        <section id="login">
+
+            <h2>Acesso administrativo</h2>
+
+            <form id="form-login">
+
+                <label for="token">
+                    Credencial de acesso
+                </label>
+
+                <input type="password"
+                       id="token"
+                       required
+                       autocomplete="current-password">
+
+                <button type="submit">
+                    Entrar
+                </button>
+
+            </form>
+
+        </section>
+
+        <!-- Mensagens do sistema -->
+        <p id="mensagem"
+           role="status"
+           aria-live="polite"></p>
+
+        <!-- Área administrativa -->
+        <section id="painel" hidden>
+
+            <div class="acoes">
+
+                <button id="novo-produto" type="button">
+                    Cadastrar produto
+                </button>
+
+                <button id="sair" type="button">
+                    Sair
+                </button>
+
+            </div>
+
+            <!-- Cadastro e edição -->
+            <section id="editor" hidden>
+
+                <h2 id="titulo-editor">
+                    Cadastrar produto
+                </h2>
+
+                <form id="form-produto">
+
+                    <input type="hidden" id="produto-id">
+
+                    <label for="titulo">
+                        Título do produto
+                    </label>
+
+                    <input type="text"
+                           id="titulo"
+                           maxlength="250"
+                           required>
+
+                    <label for="link">
+                        Link do Mercado Livre
+                    </label>
+
+                    <input type="url"
+                           id="link"
+                           required>
+
+                    <label for="foto">
+                        Fotografia do produto
+                    </label>
+
+                    <input type="file"
+                           id="foto"
+                           accept="image/jpeg,image/png,image/webp">
+
+                    <small>
+                        JPG, PNG ou WebP. Máximo de 5 MB.
+                    </small>
+
+                    <img id="preview"
+                         alt="Prévia da fotografia"
+                         hidden>
+
+                    <label for="status">
+                        Status do produto
+                    </label>
+
+                    <select id="status">
+                        <option value="disponivel">
+                            Disponível
+                        </option>
+                        <option value="vendido">
+                            Vendido
+                        </option>
+                        <option value="inativo">
+                            Inativo
+                        </option>
+                    </select>
+
+                    <div class="acoes">
+
+                        <button type="submit">
+                            Salvar produto
+                        </button>
+
+                        <button id="cancelar" type="button">
+                            Cancelar
+                        </button>
+
+                    </div>
+
+                </form>
+
+            </section>
+
+            <h2>Produtos cadastrados</h2>
+
+            <div id="lista-produtos"></div>
+
+        </section>
+
+        <footer>
+            <p>Desenvolvido por <strong>Aset Studios</strong></p>
+            <a href="/">Voltar à vitrine</a>
+        </footer>
+
+    </main>
+
+</body>
+
+</html>
