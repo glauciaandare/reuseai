@@ -45,3 +45,26 @@ footer p { margin: 0 0 5px; }
     font-size: 1rem;
     color: #135e42;
 }
+
+.admin-access {
+    margin-top: 18px;
+}
+
+.admin-access a {
+    display: inline-block;
+    color: #135e42;
+    font-weight: 700;
+    padding: 10px 16px;
+    border: 1px solid #17684b;
+    border-radius: 8px;
+    text-decoration: none;
+}
+
+.admin-access a:hover {
+    background: #e8f3eb;
+}
+
+.admin-access a:focus-visible {
+    outline: 3px solid #17684b;
+    outline-offset: 3px;
+}
