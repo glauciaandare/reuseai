@@ -1,3 +1,4 @@
+import { enviarImagem } from "./imagens.js";
 import { gerenciarProdutos } from "./admin.js";
 async function autenticar(request, env) {
   const authorization = request.headers.get("Authorization");
@@ -58,7 +59,10 @@ export default {
           },
         );
       }
-
+      // Upload protegido de imagens
+      if (url.pathname === "/api/admin/imagens" && request.method === "POST") {
+        return enviarImagem(request, env);
+      }
       return gerenciarProdutos(request, env);
     }
 
